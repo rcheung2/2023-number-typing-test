@@ -1,5 +1,5 @@
 # 2023-number-typing-test
-A simple number typing test I made in Python IDLE in 2023.
+A simple number typing test I made in Python IDLE in 2023. It was relatively early in my Python relearning after I hadn't touched it since high school.
 
 Gameplay loop:
 - It will display numbers for you to type.
