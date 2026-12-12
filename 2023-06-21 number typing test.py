@@ -35,7 +35,7 @@ print("If it doesn't, then it will let you try again")
 print("...but your accuracy will go down.")
 print()
 
-print("How long do you want the numbers to be? (difficulty setting)")
+print("How long do you want the numbers to be?\n(This is the difficulty setting, given as a number of digits.)")
 
 number_length = input_check()
 
@@ -47,7 +47,7 @@ upper_bound = int(10**number_length-1)
 print()
 print("[Note: the game starts right after you press enter for the next question, so get ready.]")
 print()
-print("How long do you want the game to be?")
+print("How long do you want the game to be?\n(You will be typing that many numbers before you see your score.)")
 permanent_game_length = input_check()
 
 print()
@@ -98,7 +98,7 @@ def gameplay_loop():
 gameplay_loop()
 
 while True:
-    print("Do you want to play again with the same settings?")
+    print("Do you want to play again with the same settings? (y/n)")
     continue_condition = input()
     if continue_condition == "y" or continue_condition == "Y":
         gameplay_loop()
