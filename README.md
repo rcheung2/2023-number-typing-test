@@ -1,2 +1,13 @@
 # 2023-number-typing-test
 A simple number typing test I made in Python IDLE in 2023.
+
+Gameplay loop:
+- It will display numbers for you to type.
+- You will type them and press Enter. If you made a mistake, try again.
+- At the end, it will show you how long you took.
+
+There are two settings you need to select every time you start it:
+- how long the numbers will be
+- how many numbers per timed round
+
+It provides instructions to remind you of these when you start it up.
