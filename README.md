@@ -11,3 +11,8 @@ There are two settings you need to select every time you start it:
 - how many numbers per timed round
 
 It provides instructions to remind you of these when you start it up.
+
+# How to run
+
+1. Have Python installed.
+2. Run the .py file any way you prefer. It could be in a terminal, your preferred IDE, etc.
