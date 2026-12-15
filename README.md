@@ -14,7 +14,7 @@ It provides instructions to remind you of these when you start it up.
 
 # Other Notes
 
-This was an archived project from OneDrive, and an image of the Properties window was added for historical accuracy under archive-timestamp.
+This was an archived project from OneDrive, and an image of the Properties window was added for historical accuracy under archive-time-notes.
 
 # How to run
 
