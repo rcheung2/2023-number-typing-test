@@ -1,4 +1,4 @@
-# 2023-number-typing-test
+# 2023-python-number-typing-test
 A simple number typing test I made in Python IDLE in 2023. It was relatively early during my Python relearning after I hadn't touched it since high school.
 
 Gameplay loop:
